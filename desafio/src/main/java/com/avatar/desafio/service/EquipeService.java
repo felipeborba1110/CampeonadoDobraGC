@@ -37,8 +37,7 @@ public class EquipeService {
 
     public void deletarEquipe(String id){
         Equipe equipe = buscarEquipePorId(id);
-
-        repository.getEquipes().remove(equipe);
+        repository.removerEquipe(equipe);
     }
     public List<Equipe> listarEquipes(){
         return repository.getEquipes();

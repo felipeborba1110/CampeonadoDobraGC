@@ -15,8 +15,12 @@ public class EquipeRepository {
         equipes.add(equipe);
     }
 
-    public List <Equipe> getEquipes(){
-        return equipes;
+    public void removerEquipe(Equipe equipe){
+        equipes.remove(equipe);
+    }
+
+    public List<Equipe> getEquipes(){
+        return List.copyOf(equipes);
     }
 
 }

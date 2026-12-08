@@ -10,7 +10,19 @@ import java.util.List;
 public class LutadorRepository {
     private List<Lutador> lutadores = new ArrayList<>();
 
+    public List<Lutador> getLutadores(){
+        return List.copyOf(lutadores);
+    }
+
     public void adicionarLutador(Lutador lutador) {
         lutadores.add(lutador);
+    }
+
+    public void removerLutador(Lutador lutador){
+        lutadores.remove(lutador);
+    }
+
+    public void editarLutador(Lutador lutador, Lutador novoLutador){
+        lutadores.set(lutadores.indexOf(lutador),novoLutador);
     }
 }

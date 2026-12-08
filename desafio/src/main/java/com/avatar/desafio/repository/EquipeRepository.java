@@ -19,6 +19,4 @@ public class EquipeRepository {
         return equipes;
     }
 
-
-
 }

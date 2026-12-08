@@ -7,7 +7,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 @Repository
-public class LutadoresRepository {
+public class LutadorRepository {
     private List<Lutador> lutadores = new ArrayList<>();
 
     public void adicionarLutador(Lutador lutador) {

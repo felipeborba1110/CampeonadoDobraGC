@@ -14,9 +14,10 @@ import java.util.List;
 @Getter
 @Setter
 public class Equipe {
-    private String nome = "pensamos depois";
-    private String teamKey = "depois";
+    private String nome;
+    private String teamKey;
     private List<Lutadores> lutadores = new ArrayList<>();
+
     //https://qz489507-8080.brs.devtunnels.ms
 
 }

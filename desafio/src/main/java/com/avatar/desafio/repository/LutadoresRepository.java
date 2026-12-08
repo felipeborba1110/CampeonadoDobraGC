@@ -1,6 +1,6 @@
 package com.avatar.desafio.repository;
 
-import com.avatar.desafio.entity.Lutadores;
+import com.avatar.desafio.entity.Lutador;
 import org.springframework.stereotype.Repository;
 
 import java.util.ArrayList;
@@ -8,9 +8,9 @@ import java.util.List;
 
 @Repository
 public class LutadoresRepository {
-    private List<Lutadores> lutadores = new ArrayList<>();
+    private List<Lutador> lutadores = new ArrayList<>();
 
-    public void adicionarLutador(Lutadores lutador) {
+    public void adicionarLutador(Lutador lutador) {
         lutadores.add(lutador);
     }
 }

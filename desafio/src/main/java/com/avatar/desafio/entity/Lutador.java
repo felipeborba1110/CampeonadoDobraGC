@@ -9,7 +9,7 @@ import lombok.Setter;
 @Setter
 @NoArgsConstructor
 @AllArgsConstructor
-public class Lutadores {
+public class Lutador {
     String nome;
     String elemento;
     Habilidades habilidades;

@@ -5,6 +5,9 @@ import com.avatar.desafio.repository.EquipeRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
+import java.util.List;
+import java.util.SequencedCollection;
+
 @Service
 public class EquipeService {
     @Autowired
@@ -36,5 +39,8 @@ public class EquipeService {
         Equipe equipe = buscarEquipePorId(id);
 
         repository.getEquipes().remove(equipe);
+    }
+    public List<Equipe> listarEquipes(){
+        return repository.getEquipes();
     }
 }

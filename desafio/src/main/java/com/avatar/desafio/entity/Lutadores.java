@@ -13,5 +13,5 @@ public class Lutadores {
     String nome;
     String elemento;
     Habilidades habilidades;
-    Habilidades[] ordemCombate = new Habilidades[3];
+    Habilidades[] ordemCombate = new Habilidades[2];
 }

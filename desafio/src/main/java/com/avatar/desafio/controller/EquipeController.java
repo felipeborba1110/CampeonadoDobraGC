@@ -7,26 +7,26 @@ import org.springframework.web.bind.annotation.*;
 
 @RestController
 @AllArgsConstructor
-@RequestMapping("api")
+@RequestMapping("/api")
 public class EquipeController {
     private final EquipeService equipeService;
 
-    @PostMapping("equipes")
+    @PostMapping("/equipes")
     public Equipe criarEquipe(@RequestBody Equipe equipe){
         return equipeService.criarEquipe(equipe);
     }
 
-    @PutMapping("equipes")
+    @PutMapping("/equipes")
     public Equipe editarEquipe(@PathVariable String id, @RequestBody Equipe novaEquipe){
         return equipeService.editarEquipe(id,novaEquipe);
     }
 
-    @GetMapping("equipes")
+    @GetMapping("/equipes")
     public Equipe buscarEquipe(@PathVariable String id){
         return equipeService.buscarEquipePorId(id);
     }
 
-    @DeleteMapping("equipes")
+    @DeleteMapping("/equipes")
     public void deletarEquipe(@PathVariable String id){
         equipeService.deletarEquipe(id);
     }
